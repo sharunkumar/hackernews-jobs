@@ -4,6 +4,7 @@
 
 | Title | Apply |
 |-------|-----|
+| Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES | [Apply](https://artie.com/careers) |
 | Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again | [Apply](https://jiga.io/about-us/) |
 | Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor | [Apply](https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244) |
 | Hazel (YC W24) Is Hiring a Product Designer | [Apply](https://www.ycombinator.com/companies/hazel-2/jobs/8EhsvYE-product-designer-contract) |
@@ -31,6 +32,5 @@
 | Piramidal (YC W24) Is Hiring | [Apply](https://job-boards.greenhouse.io/piramidalinc/jobs/4443102009) |
 | PostEra (YC W20) Is Hiring AI Researchers for Drug Discovery | [Apply](https://jobs.lever.co/postera/c7d50a36-db0a-4574-bfe4-8700b74a22c0) |
 | Coris (YC S22) Is Hiring Back End Engineer | [Apply](https://www.ycombinator.com/companies/coris/jobs/h0nDly8-backend-engineer-ai-native-risk-infrastructure-integrations) |
-| Weave (YC W25) is hiring ML, AI, product, & design engineers | [Apply](https://jobs.ashbyhq.com/weave-os) |
 
 <!-- table end -->
