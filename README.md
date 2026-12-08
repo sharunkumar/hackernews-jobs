@@ -4,6 +4,8 @@
 
 | Title | Apply |
 |-------|-----|
+| QuestDB (YC S20) Is Hiring a Core Database Engineer | [Apply](https://questdb.com/careers/core-database-engineer/) |
+| Zeit AI (YC S24) is hiring a product engineer (London) | [Apply](https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593) |
 | Converge (YC S23) is hiring a product engineer (NYC) | [Apply](https://www.runconverge.com/careers/product-engineer) |
 | Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES | [Apply](https://artie.com/careers) |
 | Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again | [Apply](https://jiga.io/about-us/) |
@@ -30,7 +32,5 @@
 | Evidence (YC S21) Is Hiring Software Engineers | [Apply](https://evidence.dev/jobs) |
 | Artie (YC S23) Is Hiring Enterprise AES and Senior Engineers | [Apply](https://www.artie.com/careers) |
 | Flexport Is Hiring a Biz Ops Leader in Office of CEO | [Apply](https://www.flexport.com/company/careers/) |
-| Piramidal (YC W24) Is Hiring | [Apply](https://job-boards.greenhouse.io/piramidalinc/jobs/4443102009) |
-| PostEra (YC W20) Is Hiring AI Researchers for Drug Discovery | [Apply](https://jobs.lever.co/postera/c7d50a36-db0a-4574-bfe4-8700b74a22c0) |
 
 <!-- table end -->
