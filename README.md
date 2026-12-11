@@ -4,6 +4,7 @@
 
 | Title | Apply |
 |-------|-----|
+| Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco | [Apply](https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure) |
 | QuestDB (YC S20) Is Hiring a Core Database Engineer | [Apply](https://questdb.com/careers/core-database-engineer/) |
 | Zeit AI (YC S24) is hiring a product engineer (London) | [Apply](https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593) |
 | Converge (YC S23) is hiring a product engineer (NYC) | [Apply](https://www.runconverge.com/careers/product-engineer) |
@@ -31,6 +32,5 @@
 | Hazel (YC W24) Is Hiring | [Apply](https://www.ycombinator.com/companies/hazel-2/jobs/PpNKYBS-full-stack-engineer-ts-sci) |
 | Evidence (YC S21) Is Hiring Software Engineers | [Apply](https://evidence.dev/jobs) |
 | Artie (YC S23) Is Hiring Enterprise AES and Senior Engineers | [Apply](https://www.artie.com/careers) |
-| Flexport Is Hiring a Biz Ops Leader in Office of CEO | [Apply](https://www.flexport.com/company/careers/) |
 
 <!-- table end -->
