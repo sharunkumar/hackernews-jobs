@@ -4,6 +4,8 @@
 
 | Title | Apply |
 |-------|-----|
+| Statular (YC S23) Is Hiring a Founding Engineer | [Apply](https://www.workatastartup.com/jobs/130698) |
+| TrueVault (YC W14) Is Hiring an AE and a Customer Success Engineer | [Apply](https://www.ycombinator.com/companies/truevault) |
 | Bild AI (YC W25) Is Hiring Founding Product Engineers | [Apply](https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036) |
 | Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco | [Apply](https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure) |
 | QuestDB (YC S20) Is Hiring a Core Database Engineer | [Apply](https://questdb.com/careers/core-database-engineer/) |
@@ -30,7 +32,5 @@
 | Nango (YC W23) Is Hiring Across Eng, FDE, Marketing, DevRel | [Apply](https://nango.dev/careers) |
 | Converge (YC S23) Is Hiring a Founding Platform Engineer | [Apply](https://www.runconverge.com/careers/founding-platform-engineer) |
 | 9 Mothers (YC P26) Is Hiring in Austin, TX | [Apply](https://9mothers.com/careers) |
-| Hazel (YC W24) Is Hiring | [Apply](https://www.ycombinator.com/companies/hazel-2/jobs/PpNKYBS-full-stack-engineer-ts-sci) |
-| Evidence (YC S21) Is Hiring Software Engineers | [Apply](https://evidence.dev/jobs) |
 
 <!-- table end -->
