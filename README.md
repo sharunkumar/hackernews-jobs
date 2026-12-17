@@ -4,6 +4,7 @@
 
 | Title | Apply |
 |-------|-----|
+| Sprites (YC W22) is hiring an AI harness engineer in San Francisco | [Apply](https://www.workatastartup.com/jobs/131519) |
 | Tasklet (YC P26) Is Hiring for Customer Success in SF | [Apply](https://tasklet.ai/careers/customer-success-engineer) |
 | Statular (YC S23) Is Hiring a Founding Engineer | [Apply](https://www.workatastartup.com/jobs/130698) |
 | TrueVault (YC W14) Is Hiring an AE and a Customer Success Engineer | [Apply](https://www.ycombinator.com/companies/truevault) |
@@ -31,6 +32,5 @@
 | Bitmovin (YC S15) Is Hiring Technical Graduates in Denver (Engineering/CS Focus) | [Apply](https://bitmovin.com/careers/8660599002/) |
 | Wasmer (YC S19) Is Hiring OS/Hypervisor Experts in Europe | [Apply](https://www.workatastartup.com/jobs/98722) |
 | Nango (YC W23) Is Hiring Across Eng, FDE, Marketing, DevRel | [Apply](https://nango.dev/careers) |
-| Converge (YC S23) Is Hiring a Founding Platform Engineer | [Apply](https://www.runconverge.com/careers/founding-platform-engineer) |
 
 <!-- table end -->
