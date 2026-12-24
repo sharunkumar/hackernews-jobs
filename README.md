@@ -4,6 +4,7 @@
 
 | Title | Apply |
 |-------|-----|
+| OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area) | [Apply](https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c) |
 | Glasskube (YC S24) Is Hiring a Founding GTM in Chicago | [Apply](https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm) |
 | Sprites (YC W22) is hiring an AI harness engineer in San Francisco | [Apply](https://www.workatastartup.com/jobs/131519) |
 | Tasklet (YC P26) Is Hiring for Customer Success in SF | [Apply](https://tasklet.ai/careers/customer-success-engineer) |
@@ -31,6 +32,5 @@
 | Ashby (YC W19) Is Hiring EMs | [Apply](https://www.ashbyhq.com/careers?ashby_jid=695b1ce6-c375-4fad-94ef-61b50a3fbd28&utm_source=hn) |
 | Sava Trust (YC F25) Is Hiring a Founding Engineer in NYC | [Apply](https://www.ycombinator.com/companies/sava-trust-company/jobs) |
 | Bitmovin (YC S15) Is Hiring Technical Graduates in Denver (Engineering/CS Focus) | [Apply](https://bitmovin.com/careers/8660599002/) |
-| Wasmer (YC S19) Is Hiring OS/Hypervisor Experts in Europe | [Apply](https://www.workatastartup.com/jobs/98722) |
 
 <!-- table end -->
