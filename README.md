@@ -4,6 +4,7 @@
 
 | Title | Apply |
 |-------|-----|
+| 9 Mothers (YC P26) Is Hiring in Austin, TX | [Apply](https://9mothers.com/careers) |
 | CollectWise (YC F24) Is Hiring | [Apply](https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure) |
 | OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area) | [Apply](https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c) |
 | Glasskube (YC S24) Is Hiring a Founding GTM in Chicago | [Apply](https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm) |
@@ -31,6 +32,5 @@
 | Mbodi AI (YC P25) Is Hiring Research and Robotic Engineers | [Apply](https://www.ycombinator.com/companies/mbodi-ai/jobs) |
 | Bild AI (YC W25) Is Hiring Founding Product Engineers | [Apply](https://www.ycombinator.com/companies/bild-ai/jobs) |
 | Ashby (YC W19) Is Hiring EMs | [Apply](https://www.ashbyhq.com/careers?ashby_jid=695b1ce6-c375-4fad-94ef-61b50a3fbd28&utm_source=hn) |
-| Sava Trust (YC F25) Is Hiring a Founding Engineer in NYC | [Apply](https://www.ycombinator.com/companies/sava-trust-company/jobs) |
 
 <!-- table end -->
