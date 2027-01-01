@@ -4,6 +4,8 @@
 
 | Title | Apply |
 |-------|-----|
+| Helios (YC F26) Is Hiring a Founding Engineer in Boston | [Apply](https://www.heliosinc.ai/engineer) |
+| Statular (YC S23) Is Hiring a Founding Legal Engineer | [Apply](https://www.workatastartup.com/jobs/130666) |
 | 9 Mothers (YC P26) Is Hiring in Austin, TX | [Apply](https://9mothers.com/careers) |
 | CollectWise (YC F24) Is Hiring | [Apply](https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure) |
 | OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area) | [Apply](https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c) |
@@ -30,7 +32,5 @@
 | Y/N (YC S23) is hiring a growth lead to distribute superhuman A.I. storytelling | [Apply](https://www.ycombinator.com/companies/yn/jobs/TjDn3YZ-founding-growth-marketer) |
 | UpCodes (YC S17) is hiring SDR's to sell AI compliance software | [Apply](https://up.codes/careers?utm_source=HN) |
 | Mbodi AI (YC P25) Is Hiring Research and Robotic Engineers | [Apply](https://www.ycombinator.com/companies/mbodi-ai/jobs) |
-| Bild AI (YC W25) Is Hiring Founding Product Engineers | [Apply](https://www.ycombinator.com/companies/bild-ai/jobs) |
-| Ashby (YC W19) Is Hiring EMs | [Apply](https://www.ashbyhq.com/careers?ashby_jid=695b1ce6-c375-4fad-94ef-61b50a3fbd28&utm_source=hn) |
 
 <!-- table end -->
